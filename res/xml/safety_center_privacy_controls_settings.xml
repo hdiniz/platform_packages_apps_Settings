@@ -85,6 +85,13 @@
             android:fragment="com.android.settings.applications.ClipboardAccessFragment"
             android:order="60" />
 
+        <Preference
+            android:key="app_block_front_camera"
+            android:title="@string/app_block_front_camera_title"
+            android:summary="@string/app_block_front_camera_summary"
+            android:fragment="com.android.settings.applications.FrontCameraAccessFragment"
+            android:order="65" />
+
         <!-- Show passwords -->
         <SwitchPreferenceCompat
             android:key="show_password"

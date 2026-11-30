@@ -173,4 +173,10 @@
         android:summary="@string/app_clipboard_read_summary"
         android:fragment="com.android.settings.applications.ClipboardAccessFragment" />
 
+    <Preference
+        android:key="app_block_front_camera"
+        android:title="@string/app_block_front_camera_title"
+        android:summary="@string/app_block_front_camera_summary"
+        android:fragment="com.android.settings.applications.FrontCameraAccessFragment" />
+
 </PreferenceScreen>

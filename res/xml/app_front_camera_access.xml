@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/app_block_front_camera_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:title="@string/app_block_front_camera_intro"
+        settings:searchable="false" />
+
+    <Preference
+        android:key="app_default_block_front_camera"
+        android:title="@string/app_default_block_front_camera_title"
+        settings:controller=
+            "com.android.settings.applications.AppDefaultBlockFrontCameraPrefController" />
+
+    <Preference
+        android:key="app_block_front_camera_app_list"
+        android:title="@string/app_block_front_camera_apps_title"
+        android:summary="@string/app_block_front_camera_apps_summary"
+        settings:controller=
+            "com.android.settings.applications.BlockFrontCameraAppListPrefController" />
+
+</PreferenceScreen>

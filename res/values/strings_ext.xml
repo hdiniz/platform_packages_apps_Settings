@@ -374,4 +374,25 @@ For compatibility, this app can still see clipboard metadata, such as whether an
     <string name="app_clipboard_read_shared_uid_warning">"The clipboard access setting, blocked access message setting, and temporary Paste access are shared among these apps:
 %1$s"</string>
 
+    <string name="app_block_front_camera_title">Front camera access</string>
+    <string name="app_block_front_camera_allowed">Allow</string>
+    <string name="app_block_front_camera_allowed_summary">This app can use the front camera when it has the Camera permission</string>
+    <string name="app_block_front_camera_blocked">Block</string>
+    <string name="app_block_front_camera_blocked_summary">This app can\'t use the front camera, even with the Camera permission</string>
+    <string name="app_block_front_camera_ir_is_system_app">This setting does not apply to system apps</string>
+    <string name="app_block_front_camera_notification">Show when front camera access is blocked</string>
+    <string name="app_block_front_camera_notification_summary">Show a notification when this app is prevented from using the front camera</string>
+    <string name="app_block_front_camera_footer">Warning: Blocking may cause features of this app that use the front camera to stop working. Changes apply the next time the app opens a camera. A camera that\'s already open keeps working until the app closes it. Rear and external cameras aren\'t affected.</string>
+    <string name="app_block_front_camera_shared_uid_warning">"The front camera access setting is shared among these apps:
+%1$s"</string>
+    <string name="app_block_front_camera_summary">Control which apps can use the front camera</string>
+    <string name="app_block_front_camera_intro">Choose which apps can use the front camera, even when they have the Camera permission. Rear and external cameras aren\'t affected.</string>
+    <string name="app_default_block_front_camera_title">Default access for third-party apps</string>
+    <string name="app_default_block_front_camera_description">Choose the front camera access used by default for third-party apps. This default applies across all users on this device.</string>
+    <string name="app_default_block_front_camera_allowed_summary">Third-party apps can use the front camera when they have the Camera permission.</string>
+    <string name="app_default_block_front_camera_blocked_summary">Third-party apps can\'t use the front camera unless you allow it for them.</string>
+    <string name="app_block_front_camera_apps_title">Manage app access</string>
+    <string name="app_block_front_camera_apps_summary">Choose which apps can use the front camera</string>
+    <string name="app_block_front_camera_dvr_default_setting">Follow system front camera access setting</string>
+
 </resources>
